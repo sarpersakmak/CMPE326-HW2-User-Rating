@@ -1,4 +1,4 @@
-# CMPE326 — Homework 2: User Rating System
+# User Rating System
 
 **Course:** CMPE326 Concepts of Programming Languages —
 **Author:** Sarper Sakmak  
